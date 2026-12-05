@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-05T11:36:10.109565Z",
+  "updatedAt": "2026-12-05T19:59:43.174660Z",
   "channelId": "UCe3jQ13Ci0w03QtQuLxQjrQ",
   "videos": [
+    {
+      "id": "Rl1FPfs1S3U",
+      "title": "December 5th, 2026",
+      "published": "2026-12-05T15:17:10+00:00",
+      "description": "Carol Elizabeth Gordon's Memorial",
+      "url": "https://www.youtube.com/watch?v=Rl1FPfs1S3U",
+      "embedUrl": "https://www.youtube.com/embed/Rl1FPfs1S3U",
+      "thumbnail": "https://i.ytimg.com/vi/Rl1FPfs1S3U/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/Rl1FPfs1S3U/maxresdefault.jpg"
+    },
     {
       "id": "L9BDG73iePI",
       "title": "November 29th, 2026",
@@ -31,16 +41,6 @@
       "embedUrl": "https://www.youtube.com/embed/YpRC7Lh7wjo",
       "thumbnail": "https://i.ytimg.com/vi/YpRC7Lh7wjo/hqdefault.jpg",
       "thumbnailLarge": "https://i.ytimg.com/vi/YpRC7Lh7wjo/maxresdefault.jpg"
-    },
-    {
-      "id": "5cq-kSfu__A",
-      "title": "November 8th, 2026",
-      "published": "2026-11-09T06:04:21+00:00",
-      "description": "Welcome to The Church at Benbrook. Join us for worship and prayer.",
-      "url": "https://www.youtube.com/watch?v=5cq-kSfu__A",
-      "embedUrl": "https://www.youtube.com/embed/5cq-kSfu__A",
-      "thumbnail": "https://i.ytimg.com/vi/5cq-kSfu__A/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/5cq-kSfu__A/maxresdefault.jpg"
     }
   ]
 }
