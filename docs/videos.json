@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-06T11:29:59.316080Z",
+  "updatedAt": "2026-12-06T19:59:10.015830Z",
   "channelId": "UCe3jQ13Ci0w03QtQuLxQjrQ",
   "videos": [
+    {
+      "id": "au5xbYcZimk",
+      "title": "December 6th, 2026",
+      "published": "2026-12-06T12:47:23+00:00",
+      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
+      "url": "https://www.youtube.com/watch?v=au5xbYcZimk",
+      "embedUrl": "https://www.youtube.com/embed/au5xbYcZimk",
+      "thumbnail": "https://i.ytimg.com/vi/au5xbYcZimk/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/au5xbYcZimk/maxresdefault.jpg"
+    },
     {
       "id": "Rl1FPfs1S3U",
       "title": "December 5th, 2026",
@@ -31,16 +41,6 @@
       "embedUrl": "https://www.youtube.com/embed/XiOYs3pc-0s",
       "thumbnail": "https://i.ytimg.com/vi/XiOYs3pc-0s/hqdefault.jpg",
       "thumbnailLarge": "https://i.ytimg.com/vi/XiOYs3pc-0s/maxresdefault.jpg"
-    },
-    {
-      "id": "YpRC7Lh7wjo",
-      "title": "November 15th, 2026",
-      "published": "2026-11-16T06:27:54+00:00",
-      "description": "Welcome to The Church at Benbrook. Join us for worship and prayer.",
-      "url": "https://www.youtube.com/watch?v=YpRC7Lh7wjo",
-      "embedUrl": "https://www.youtube.com/embed/YpRC7Lh7wjo",
-      "thumbnail": "https://i.ytimg.com/vi/YpRC7Lh7wjo/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/YpRC7Lh7wjo/maxresdefault.jpg"
     }
   ]
 }
