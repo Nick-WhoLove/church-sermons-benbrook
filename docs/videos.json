@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-13T05:51:01.778112Z",
+  "updatedAt": "2026-12-13T21:01:08.129417Z",
   "channelId": "UCe3jQ13Ci0w03QtQuLxQjrQ",
   "videos": [
+    {
+      "id": "tPzUOjjLh5Q",
+      "title": "December 13th, 2026",
+      "published": "2026-12-13T13:52:40+00:00",
+      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
+      "url": "https://www.youtube.com/watch?v=tPzUOjjLh5Q",
+      "embedUrl": "https://www.youtube.com/embed/tPzUOjjLh5Q",
+      "thumbnail": "https://i.ytimg.com/vi/tPzUOjjLh5Q/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/tPzUOjjLh5Q/maxresdefault.jpg"
+    },
+    {
+      "id": "ks_NzheXKmg",
+      "title": "December 13th, 2026",
+      "published": "2026-12-13T13:51:14+00:00",
+      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
+      "url": "https://www.youtube.com/watch?v=ks_NzheXKmg",
+      "embedUrl": "https://www.youtube.com/embed/ks_NzheXKmg",
+      "thumbnail": "https://i.ytimg.com/vi/ks_NzheXKmg/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/ks_NzheXKmg/maxresdefault.jpg"
+    },
+    {
+      "id": "fiP-5PlICSs",
+      "title": "December 13th, 2026",
+      "published": "2026-12-13T13:50:37+00:00",
+      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
+      "url": "https://www.youtube.com/watch?v=fiP-5PlICSs",
+      "embedUrl": "https://www.youtube.com/embed/fiP-5PlICSs",
+      "thumbnail": "https://i.ytimg.com/vi/fiP-5PlICSs/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/fiP-5PlICSs/maxresdefault.jpg"
+    },
     {
       "id": "x24mCJ2kPBc",
       "title": "Deavers Funeral Service - December 7th 2026",
@@ -11,36 +41,6 @@
       "embedUrl": "https://www.youtube.com/embed/x24mCJ2kPBc",
       "thumbnail": "https://i.ytimg.com/vi/x24mCJ2kPBc/hqdefault.jpg",
       "thumbnailLarge": "https://i.ytimg.com/vi/x24mCJ2kPBc/maxresdefault.jpg"
-    },
-    {
-      "id": "au5xbYcZimk",
-      "title": "December 6th, 2026",
-      "published": "2026-12-07T06:12:29+00:00",
-      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
-      "url": "https://www.youtube.com/watch?v=au5xbYcZimk",
-      "embedUrl": "https://www.youtube.com/embed/au5xbYcZimk",
-      "thumbnail": "https://i.ytimg.com/vi/au5xbYcZimk/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/au5xbYcZimk/maxresdefault.jpg"
-    },
-    {
-      "id": "Rl1FPfs1S3U",
-      "title": "December 5th, 2026",
-      "published": "2026-12-06T05:24:38+00:00",
-      "description": "Carol Elizabeth Gordon's Memorial",
-      "url": "https://www.youtube.com/watch?v=Rl1FPfs1S3U",
-      "embedUrl": "https://www.youtube.com/embed/Rl1FPfs1S3U",
-      "thumbnail": "https://i.ytimg.com/vi/Rl1FPfs1S3U/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/Rl1FPfs1S3U/maxresdefault.jpg"
-    },
-    {
-      "id": "L9BDG73iePI",
-      "title": "November 29th, 2026",
-      "published": "2026-11-30T06:26:51+00:00",
-      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
-      "url": "https://www.youtube.com/watch?v=L9BDG73iePI",
-      "embedUrl": "https://www.youtube.com/embed/L9BDG73iePI",
-      "thumbnail": "https://i.ytimg.com/vi/L9BDG73iePI/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/L9BDG73iePI/maxresdefault.jpg"
     }
   ]
 }
