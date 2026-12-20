@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-20T11:45:40.538848Z",
+  "updatedAt": "2026-12-20T16:58:17.261450Z",
   "channelId": "UCe3jQ13Ci0w03QtQuLxQjrQ",
   "videos": [
+    {
+      "id": "446bsHQsgHE",
+      "title": "December 20th, 2026",
+      "published": "2026-12-20T15:55:03+00:00",
+      "description": "Welcome to The Church at Benbrook. Thank you for joining us for worship and prayer.",
+      "url": "https://www.youtube.com/watch?v=446bsHQsgHE",
+      "embedUrl": "https://www.youtube.com/embed/446bsHQsgHE",
+      "thumbnail": "https://i.ytimg.com/vi/446bsHQsgHE/hqdefault.jpg",
+      "thumbnailLarge": "https://i.ytimg.com/vi/446bsHQsgHE/maxresdefault.jpg"
+    },
     {
       "id": "tPzUOjjLh5Q",
       "title": "December 13th, 2026",
@@ -31,16 +41,6 @@
       "embedUrl": "https://www.youtube.com/embed/fiP-5PlICSs",
       "thumbnail": "https://i.ytimg.com/vi/fiP-5PlICSs/hqdefault.jpg",
       "thumbnailLarge": "https://i.ytimg.com/vi/fiP-5PlICSs/maxresdefault.jpg"
-    },
-    {
-      "id": "x24mCJ2kPBc",
-      "title": "Deavers Funeral Service - December 7th 2026",
-      "published": "2026-12-08T06:27:51+00:00",
-      "description": "Funeral Service for Betty Jo Deavers.",
-      "url": "https://www.youtube.com/watch?v=x24mCJ2kPBc",
-      "embedUrl": "https://www.youtube.com/embed/x24mCJ2kPBc",
-      "thumbnail": "https://i.ytimg.com/vi/x24mCJ2kPBc/hqdefault.jpg",
-      "thumbnailLarge": "https://i.ytimg.com/vi/x24mCJ2kPBc/maxresdefault.jpg"
     }
   ]
 }
